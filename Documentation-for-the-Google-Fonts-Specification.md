@@ -126,13 +126,13 @@
 * [[com.google.fonts/test/160]] "Check name table: POSTSCRIPT_NAME entries."
 * [[com.google.fonts/test/161]] "Check name table: TYPOGRAPHIC_FAMILY_NAME entries."
 * [[com.google.fonts/test/162]] "Check name table: TYPOGRAPHIC_SUBFAMILY_NAME entries."
-* PROPOSAL: [[com.google.fonts/test/163]] "Combined length of family and style name must not exceed 20 characters." (requested at: #1488)
-* PROPOSAL: [[com.google.fonts/test/164]] "Check small caps ot code is correct." (requested at: #1575)
-* PROPOSAL: [[com.google.fonts/test/165]] "Visual regression checks." (requested at: #1579)
-* PROPOSAL: [[com.google.fonts/test/166]] "Check if family has siblings." (requested at: #1568)
-* PROPOSAL: [[com.google.fonts/test/167]] "Check Source Foundry font-v versioning scheme." (requested at: #1563)
-* PROPOSAL: [[com.google.fonts/test/168]] "Vertical metrics must be consistent in superfamilies." (requested at: #1487)
-* PROPOSAL: [[com.google.fonts/test/169]] "Check for OpenType Features that help languages work." (requested at: #1384)
-* PROPOSAL: [[com.google.fonts/test/170]] "Check for missing codepoints." (requested at: #1232)
-* PROPOSAL: [[com.google.fonts/test/171]] "Check GSUB/GPOS tables for required features." (requested at: #1188)
-* PROPOSAL: [[com.google.fonts/test/172]] "Check if Vietnamese glyphs are made in the preferred way." (requested at: #1187)
+* **PROPOSAL:** [[com.google.fonts/test/163]] "Combined length of family and style name must not exceed 20 characters." (requested at: #1488)
+* **PROPOSAL:** [[com.google.fonts/test/164]] "Check small caps ot code is correct." (requested at: #1575)
+* **PROPOSAL:** [[com.google.fonts/test/165]] "Visual regression checks." (requested at: #1579)
+* **PROPOSAL:** [[com.google.fonts/test/166]] "Check if family has siblings." (requested at: #1568)
+* **PROPOSAL:** [[com.google.fonts/test/167]] "Check Source Foundry font-v versioning scheme." (requested at: #1563)
+* **PROPOSAL:** [[com.google.fonts/test/168]] "Vertical metrics must be consistent in superfamilies." (requested at: #1487)
+* **PROPOSAL:** [[com.google.fonts/test/169]] "Check for OpenType Features that help languages work." (requested at: #1384)
+* **PROPOSAL:** [[com.google.fonts/test/170]] "Check for missing codepoints." (requested at: #1232)
+* **PROPOSAL:** [[com.google.fonts/test/171]] "Check GSUB/GPOS tables for required features." (requested at: #1188)
+* **PROPOSAL:** [[com.google.fonts/test/172]] "Check if Vietnamese glyphs are made in the preferred way." (requested at: #1187)
