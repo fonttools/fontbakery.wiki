@@ -16,7 +16,7 @@ com.google.fonts/test/167
 #### Rationale
 [...]
 
-#### Afects
+#### Affects
 _<Does it affect specific versions of web-browsers, applications or operating systems ?>_
 
 [...]
