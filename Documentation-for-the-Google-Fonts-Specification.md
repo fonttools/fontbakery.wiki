@@ -14,18 +14,11 @@
 * [[com.google.fonts/test/014]] "Make sure all font files have the same version value."
 * [[com.google.fonts/test/015]] "Font has post table version 2 ?"
 * [[com.google.fonts/test/016]] "Checking OS/2 fsType."
-* com.google.fonts/test/017 is deprecated
+* **DEPRECATED: com.google.fonts/test/017**
 * [[com.google.fonts/test/018]] "Checking OS/2 achVendID."
 * [[com.google.fonts/test/019]] "Substitute copyright, registered and trademark symbols in name table entries."
 * [[com.google.fonts/test/020]] "Checking OS/2 usWeightClass."
-* com.google.fonts/test/021 is deprecated
-* com.google.fonts/test/022 is deprecated
-* com.google.fonts/test/023 is deprecated
-* com.google.fonts/test/024 is deprecated
-* com.google.fonts/test/025 is deprecated
-* com.google.fonts/test/026 is deprecated
-* com.google.fonts/test/027 is deprecated
-* com.google.fonts/test/028 is deprecated
+* **DEPRECATED: com.google.fonts/test/021 until com.google.fonts/test/028**
 * [[com.google.fonts/test/029]] "Check copyright namerecords match license file."
 * [[com.google.fonts/test/030]] ""License URL matches License text on name table ?"
 * [[com.google.fonts/test/031]] "Description strings in the name table must not contain copyright info."
@@ -48,7 +41,7 @@
 * [[com.google.fonts/test/048]] "Font has **proper** whitespace glyph names ?"
 * [[com.google.fonts/test/049]] "Whitespace glyphs have ink ?"
 * [[com.google.fonts/test/050]] "Whitespace glyphs have coherent widths ?"
-* com.google.fonts/test/051 is deprecated
+* **DEPRECATED: com.google.fonts/test/051**
 * [[com.google.fonts/test/052]] "Font contains all required tables ?"
 * [[com.google.fonts/test/053]] "Are there unwanted tables ?"
 * [[com.google.fonts/test/054]] "Show hinting filesize impact."
@@ -117,38 +110,11 @@
 * [[com.google.fonts/test/117]] "Version number has increased since previous release on Google Fonts?"
 * [[com.google.fonts/test/118]] "Glyphs are similiar to Google Fonts version ?"
 * [[com.google.fonts/test/119]] "TTFAutohint x-height increase value is same as in previous release on Google Fonts ?"
-* com.google.fonts/test/120 is deprecated
-* com.google.fonts/test/121 is deprecated
-* com.google.fonts/test/122 is deprecated
-* com.google.fonts/test/123 is deprecated
-* com.google.fonts/test/124 is deprecated
-* com.google.fonts/test/125 is deprecated
-* com.google.fonts/test/126 is deprecated
-* com.google.fonts/test/127 is deprecated
-* com.google.fonts/test/128 is deprecated
+* **DEPRECATED: com.google.fonts/test/120 until com.google.fonts/test/128**
 * [[com.google.fonts/test/129]] "Checking OS/2 fsSelection value."
 * [[com.google.fonts/test/130]] "Checking post.italicAngle value."
 * [[com.google.fonts/test/131]] "Checking head.macStyle value."
-* com.google.fonts/test/132 is deprecated
-* com.google.fonts/test/133 is deprecated
-* com.google.fonts/test/134 is deprecated
-* com.google.fonts/test/135 is deprecated
-* com.google.fonts/test/136 is deprecated
-* com.google.fonts/test/137 is deprecated
-* com.google.fonts/test/138 is deprecated
-* com.google.fonts/test/139 is deprecated
-* com.google.fonts/test/140 is deprecated
-* com.google.fonts/test/141 is deprecated
-* com.google.fonts/test/142 is deprecated
-* com.google.fonts/test/143 is deprecated
-* com.google.fonts/test/144 is deprecated
-* com.google.fonts/test/145 is deprecated
-* com.google.fonts/test/146 is deprecated
-* com.google.fonts/test/147 is deprecated
-* com.google.fonts/test/148 is deprecated
-* com.google.fonts/test/149 is deprecated
-* com.google.fonts/test/150 is deprecated
-* com.google.fonts/test/151 is deprecated
+* **DEPRECATED: com.google.fonts/test/132 until com.google.fonts/test/151**
 * [[com.google.fonts/test/152]] "Name table strings must not contain 'Reserved Font Name'."
 * [[com.google.fonts/test/153]] "Check if each glyph has the recommended amount of contours. This test is useful to check if glyphs are incorrectly constructed."
 * [[com.google.fonts/test/154]] "Check font has same encoded glyphs as version hosted on fonts.google.com."
