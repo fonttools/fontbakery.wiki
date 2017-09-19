@@ -1,0 +1,8 @@
+* [[com.google.fonts/test/001]] "Checking file is named canonically"
+* [[com.google.fonts/test/002]] "Checking all files are in the same directory"
+* [[com.google.fonts/test/003]] "Does DESCRIPTION file contain broken links ?"
+* [[com.google.fonts/test/004]] "Is this a propper HTML snippet ?"
+* [[com.google.fonts/test/005]] "DESCRIPTION.en_us.html must have more than 200 bytes."
+* [[com.google.fonts/test/006]] "DESCRIPTION.en_us.html must have less than 1000 bytes."
+* [[com.google.fonts/test/007]] "Font designer field in METADATA.pb must not be 'unknown'."
+* [[com.google.fonts/test/008]] "Fonts have consistent underline thickness?"
