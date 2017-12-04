@@ -1,5 +1,5 @@
 #### Requested at
-https://github.com/googlefonts/fontbakery/issues/1563
+https://github.com/googlefonts/fontbakery/issues/1568
 
 #### Status
 Incomplete proposal. Needs further info prior to implementation.
@@ -8,7 +8,7 @@ Incomplete proposal. Needs further info prior to implementation.
 com.google.fonts/test/167
 
 #### Title
-"Check Source Foundry font-v versioning scheme."
+"Check if family has siblings."
 
 #### Description
 [...]
